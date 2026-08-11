@@ -2,6 +2,8 @@
 
 A simple tool that lets you build a clean CV right in your browser. Type your details on the left and watch the preview update live on the right. When you are happy with the result, export it as a PDF.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-blue?style=for-the-badge)](https://rasul-mushtaq.github.io/cv-builder/)
+
 ## Features
 
 - Live preview as you type
